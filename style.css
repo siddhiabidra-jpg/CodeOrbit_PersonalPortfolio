@@ -309,6 +309,9 @@ section h2 {
     transition: 0.3s;
 
     border-top: 4px solid #2563eb;
+
+    display: flex;
+    flex-direction: column;
 }
 
 .project-card:hover {
@@ -333,13 +336,33 @@ section h2 {
 
     color: #111827;
 
-    margin-bottom: 15px;
+    margin-bottom: 8px;
 }
 
 .project-card p {
     color: #4b5563;
 
     margin-bottom: 12px;
+}
+
+.project-label {
+    display: inline-block;
+
+    align-self: flex-start;
+
+    margin-bottom: 15px !important;
+
+    padding: 5px 10px;
+
+    border-radius: 15px;
+
+    background-color: #dbeafe;
+
+    color: #1d4ed8 !important;
+
+    font-size: 12px;
+
+    font-weight: bold;
 }
 
 .project-tech {
@@ -349,13 +372,15 @@ section h2 {
 
     gap: 8px;
 
-    margin-top: 20px;
+    margin-top: auto;
+
+    padding-top: 10px;
 }
 
 .project-tech span {
-    background-color: #dbeafe;
+    background-color: #e0e7ff;
 
-    color: #1d4ed8;
+    color: #1e40af;
 
     padding: 5px 10px;
 
@@ -364,6 +389,184 @@ section h2 {
     font-size: 12px;
 
     font-weight: bold;
+}
+
+
+/* ========================================
+   PROJECT BUTTONS
+======================================== */
+
+.project-buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.project-button {
+    display: inline-block;
+
+    margin-top: 0;
+
+    padding: 9px 18px;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.project-button:hover {
+    background-color: #1d4ed8;
+
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   1M1B PROJECT DOCUMENT COLLECTION
+======================================== */
+
+#1m1b-projects {
+    background-color: #f5f7fb;
+}
+
+.section-intro {
+    max-width: 750px;
+
+    margin: -15px auto 35px;
+
+    text-align: center;
+
+    color: #4b5563;
+
+    font-size: 17px;
+}
+
+.document-collection {
+    max-width: 950px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.document-row {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 18px 22px;
+
+    background-color: white;
+
+    border-radius: 12px;
+
+    border-left: 4px solid #2563eb;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.06);
+
+    transition: 0.3s;
+}
+
+.document-row:hover {
+    transform: translateX(5px);
+
+    box-shadow:
+        0 8px 18px rgba(0, 0, 0, 0.09);
+}
+
+.document-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    min-width: 0;
+}
+
+.document-icon {
+    width: 44px;
+
+    height: 44px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background-color: #dbeafe;
+
+    border-radius: 10px;
+
+    font-size: 22px;
+}
+
+.document-info h3 {
+    color: #111827;
+
+    font-size: 17px;
+
+    margin-bottom: 2px;
+}
+
+.document-info p {
+    color: #6b7280;
+
+    font-size: 13px;
+}
+
+.document-button {
+    flex-shrink: 0;
+
+    display: inline-block;
+
+    padding: 8px 16px;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.document-button:hover {
+    background-color: #1d4ed8;
+
+    transform: translateY(-2px);
 }
 
 
@@ -557,9 +760,6 @@ section h2 {
     font-weight: bold;
 }
 
-
-/* AVAILABLE */
-
 .certificate-status.available {
     background-color: #dcfce7;
 
@@ -567,9 +767,6 @@ section h2 {
 
     border: 1px solid #86efac;
 }
-
-
-/* COMING SOON */
 
 .certificate-status.coming-soon {
     background-color: #fef3c7;
@@ -662,7 +859,6 @@ footer {
 ======================================== */
 
 button#scrollTopBtn {
-
     position: fixed !important;
 
     left: 50% !important;
@@ -711,14 +907,12 @@ button#scrollTopBtn {
 }
 
 button#scrollTopBtn.show {
-
     opacity: 1 !important;
 
     visibility: visible !important;
 }
 
 button#scrollTopBtn:hover {
-
     background-color: #1d4ed8 !important;
 
     transform:
@@ -731,7 +925,7 @@ button#scrollTopBtn:hover {
    RESPONSIVE DESIGN
 ======================================== */
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
 
     .projects-container {
         grid-template-columns: 1fr 1fr;
@@ -819,6 +1013,25 @@ button#scrollTopBtn:hover {
         grid-template-columns: 1fr;
     }
 
+    .project-buttons {
+        justify-content: center;
+    }
+
+
+    /* 1M1B DOCUMENTS */
+
+    .document-row {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 12px;
+    }
+
+    .document-button {
+        align-self: flex-start;
+    }
+
 
     /* INTERNSHIPS */
 
@@ -843,7 +1056,6 @@ button#scrollTopBtn:hover {
     /* SCROLL BUTTON */
 
     button#scrollTopBtn {
-
         width: 45px !important;
 
         height: 45px !important;
@@ -862,7 +1074,6 @@ button#scrollTopBtn:hover {
     }
 
     button#scrollTopBtn:hover {
-
         transform:
             translateX(-50%)
             translateY(-4px) !important;
