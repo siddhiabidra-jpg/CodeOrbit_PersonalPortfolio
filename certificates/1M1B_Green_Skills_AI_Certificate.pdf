@@ -1,0 +1,42 @@
+```html
+<!-- 1M1B -->
+
+<div class="certificate-card">
+
+    <div class="certificate-icon">
+        🌱
+    </div>
+
+    <h3>
+        1M1B
+    </h3>
+
+    <h4>
+        Green Skills & Applied AI Certificate
+    </h4>
+
+    <p>
+        Certificate received for completing the
+        1M1B Green Skills & Applied AI internship.
+    </p>
+
+    <span class="certificate-status available">
+
+        ✓ Certificate Available
+
+    </span>
+
+    <br><br>
+
+    <a
+        href="https://drive.google.com/file/d/13hrhADrluhn81XJNtBkPmryIon0NjgCA/view?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="certificate-button">
+
+        📜 View Certificate
+
+    </a>
+
+</div>
+```
